@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css?family=Enriqueta&display=swap');
+@import url("https://fonts.googleapis.com/css?family=Quicksand&display=swap");
+@import url('https://fonts.googleapis.com/css?family=Raleway:400,800,900&display=swap');
+* {
+    font-family: Quicksand;
+}
+
+.main_container {
+    margin: 4% 0px 0px 0px;
+}
+
+
+/* dashbord  start*/
+
+.dashbord_title_name {
+    font-size: 25px;
+    font-weight: 400;
+    padding: 0;
+    margin: 0;
+}
+
+.dashbord_reminders_button_div {
+    margin: 1.7% 0px 0px 0px;
+}
+
+.dashbord_reminders_button_div .fa-clock-o {
+    margin: 0 3%;
+}
+
+.dashbord_collection_button_div {
+    margin: 1.7% 0px 0px 0px;
+}
+
+.dashbord_collection_button_div .fa-server {
+    margin: 0 3%;
+}
+.dashbord_edit_delete_icon{
+	width:25%;
+	height:40px;
+}
+.dashboard_search_btn{
+
+margin: 50% 0px 0px 0px;
+}
+
+/* dashbord end */
+
+
+/* collecter by  start*/
+
+.collecter_by_save_btn {
+    margin: 1.6% 0px 0px 0px;
+}
+
+.collecter_by_save_btn .fa-save {
+    margin: 0 3%;
+}
+
+
+/* collecter by end */
+
+
+/* 
+  ##Device = Desktops
+  ##Screen = 1281px to higher resolution desktops
+*/
+
+@media (min-width: 1281px) {}
+
+
+/* 
+##Device = Laptops, Desktops
+##Screen = B/w 1025px to 1280px
+*/
+
+@media (min-width: 1025px) and (max-width: 1280px) {}
+
+
+/* 
+##Device = Tablets, Ipads (portrait)
+##Screen = B/w 768px to 1024px
+*/
+
+@media (min-width: 768px) and (max-width: 1024px) {}
+
+
+/* 
+##Device = Tablets, Ipads (landscape)
+##Screen = B/w 768px to 1024px
+*/
+
+@media (min-width: 768px) and (max-width: 1024px) and (orientation: landscape) {
+    .main_container {
+        margin: 5% 0px 0px 0px;
+    }
+    .dashbord_reminders_button_div {
+        margin: 2.5% 0px 0px 0px;
+    }
+    .dashbord_reminders_button_div .fa-clock-o {
+        margin: 0 3%;
+    }
+    .dashbord_collection_button_div {
+        margin: 2.5% 0px 0px 0px;
+    }
+    .dashbord_collection_button_div .fa-server {
+        margin: 0 3%;
+    }
+	.dashbord_edit_delete_icon{
+		width:35%;
+	height:40px;
+	}
+}
+
+
+/* 
+##Device = Low Resolution Tablets, Mobiles (Landscape)
+##Screen = B/w 481px to 767px
+*/
+
+@media (min-width: 481px) and (max-width: 767px) {
+    .main_container {
+        margin: 9% 0px 0px 0px;
+    }
+	.dashbord_edit_delete_icon{
+	width:15%;
+	height:30px;
+	margin:0% 0% 0% 0%;
+
+}
+}
+
+
+/* 
+##Device = Most of the Smartphones Mobiles (Portrait)
+##Screen = B/w 320px to 479px
+*/
+
+@media (min-width: 320px) and (max-width: 480px) {
+    .main_container {
+        margin: 15% 0px 0px 0px;
+    }
+	.dashbord_edit_delete_icon{
+	width:15%;
+	height:30px;
+	margin:-7% 0% 0% 0%;
+
+}
+}
+
+
+/*index D end  */
